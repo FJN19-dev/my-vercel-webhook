@@ -1,0 +1,8 @@
+{
+  "name": "my-vercel-webhook",
+  "version": "1.0.0",
+  "main": "api/sendFruit.js",
+  "scripts": {
+    "start": "node api/sendFruit.js"
+  }
+}
